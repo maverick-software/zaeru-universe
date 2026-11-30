@@ -2,6 +2,7 @@
 
 **Title of the work:**
 **Author(s):**
+**Timeline:** (Prime, an existing branch id, or "new branch")
 **Timeline span:** (for example, 1240 AL – 1241 AL)
 **Reserved period:** (issue number, or "none")
 

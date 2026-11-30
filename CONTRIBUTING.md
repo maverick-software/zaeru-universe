@@ -22,7 +22,9 @@ You write  →  You open a submission PR  →  The canon agent checks it  →  T
 
 - Contradicting an accepted fact, event, character or law.
 - Editing or deleting existing canon files. Canon is append-only.
-- Placing new events before the present edge in a way that changes known history.
+- Placing new events before the present edge in a way that changes known history. If your story changes the past, it belongs in a **new branch timeline** (see Immutable Laws III to V). Declare it, and it will be registered.
+- Establishing any one religion, god or afterlife as objectively true (Immutable Law VI). Faiths are recorded as beliefs.
+- Technology or powers with no cost, limit or way to fail (Immutable Law VII).
 - Using a name from [retired-names.md](canon/registry/retired-names.md) or another existing franchise.
 - Content that infringes someone else's rights.
 

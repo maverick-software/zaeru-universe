@@ -12,6 +12,7 @@ The `canon.yaml` file tells the canon agent exactly what you're claiming, so it 
 
 ```yaml
 title: ""
+timeline: prime                # or a branch id; or "new-branch" if your story opens a rift
 timeline_span: "1240 AL – 1241 AL"
 reserved_period: null          # the reservation issue number, if you have one
 new_places:

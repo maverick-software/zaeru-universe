@@ -25,7 +25,7 @@ Every story that is accepted becomes permanent history. The past is never rewrit
 | Path | What it holds |
 |---|---|
 | [`canon/foundation/`](canon/foundation/) | The bedrock: premise, cosmology, the **Immutable Laws**, and the **Natural Order** (physical forces and the elements) |
-| [`canon/registry/`](canon/registry/) | Every named place, from galaxies down to villages, in a structured, machine-checkable form |
+| [`canon/registry/`](canon/registry/) | Every named place, from galaxies down to villages, and every timeline (Prime and its branches), in structured, machine-checkable form |
 | [`canon/timeline/`](canon/timeline/) | The master timeline, ages and reckoning, plus reserved future periods |
 | [`canon/characters/`](canon/characters/) | Character records |
 | [`canon/stories/`](canon/stories/) | Accepted stories, in the order they were accepted |
@@ -40,6 +40,7 @@ Every story that is accepted becomes permanent history. The past is never rewrit
 - **Primary world:** Vaelor, where the story begins and from which it spreads
 - **Other worlds of Caehlivar:** Orath, Taldra, Ithra, Kaelor, Thalor, Ardun
 - **First named land:** Aurendal, on Vaelor
+- **Timelines:** the Prime timeline, plus any branches torn by time travel
 
 Start with the [premise](canon/foundation/premise.md).
 
