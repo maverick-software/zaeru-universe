@@ -1,0 +1,320 @@
+# Zaeru Universe: Place Registry
+#
+# Every named place in canon must appear here exactly once.
+# Hierarchy (largest to smallest):
+#   universe > galaxy > star_system > planet > continent > region
+#   > state_territory > city > town > village
+#
+# Rules checked by the review agent:
+#   - `id` is unique and never reused, even if a place is destroyed.
+#   - `parent` must point to an existing id exactly one level up
+#     (a level may be skipped only when the parent level is still unnamed).
+#   - `name` is unique within the same parent.
+#   - Accepted entries are never deleted. A place that is destroyed or lost
+#     gets `state: lost` plus the canon reference that records it.
+#
+# status: draft | canon       (draft = proposed in this PR, not yet accepted)
+# state:  extant | lost | unknown
+
+- id: zaeru
+  name: Zaeru
+  level: universe
+  parent: null
+  status: draft
+  state: extant
+  notes: '"That which waits" in the old tongue. Proper name of the universe.'
+
+- id: caehlivar
+  name: Caehlivar
+  level: galaxy
+  parent: zaeru
+  status: draft
+  state: extant
+  aka: ["the Turning Hearth"]
+
+# --- Star systems (names pending) -------------------------------------------
+
+- id: sys-vaelor
+  name: Ilenna           # the star; the system is "the Ilenna system"
+  tongue: calvenic
+  meaning: '"Sun" (ilen + -a). In poetry, "the Waning Lamp"'
+  level: star_system
+  parent: caehlivar
+  status: draft
+  state: extant
+- id: sys-orath
+  name: null
+  level: star_system
+  parent: caehlivar
+  status: draft
+  state: extant
+- id: sys-taldra
+  name: null
+  level: star_system
+  parent: caehlivar
+  status: draft
+  state: extant
+- id: sys-ithra
+  name: null
+  level: star_system
+  parent: caehlivar
+  status: draft
+  state: extant
+- id: sys-kaelor
+  name: null
+  level: star_system
+  parent: caehlivar
+  status: draft
+  state: extant
+- id: sys-thalor
+  name: null
+  level: star_system
+  parent: caehlivar
+  status: draft
+  state: extant
+- id: sys-ardun
+  name: null
+  level: star_system
+  parent: caehlivar
+  status: draft
+  state: extant
+
+# --- Planets -----------------------------------------------------------------
+
+- id: vaelor
+  name: Vaelor
+  level: planet
+  parent: sys-vaelor
+  status: draft
+  state: extant
+  role: primary          # the story begins here and expands outward
+- id: orath
+  name: Orath
+  level: planet
+  parent: sys-orath
+  status: draft
+  state: extant
+- id: taldra
+  name: Taldra
+  level: planet
+  parent: sys-taldra
+  status: draft
+  state: extant
+- id: ithra
+  name: Ithra
+  level: planet
+  parent: sys-ithra
+  status: draft
+  state: extant
+- id: kaelor
+  name: Kaelor
+  level: planet
+  parent: sys-kaelor
+  status: draft
+  state: extant
+- id: thalor
+  name: Thalor
+  level: planet
+  parent: sys-thalor
+  status: draft
+  state: extant
+- id: ardun
+  name: Ardun
+  level: planet
+  parent: sys-ardun
+  status: draft
+  state: extant
+
+# --- Vaelor ------------------------------------------------------------------
+# Names follow canon/languages/tongues-of-vaelor.md.
+# `name` is the canonical name; `common_name` is the everyday or translated form.
+
+- id: calvenna
+  name: Calvenna
+  level: continent
+  parent: vaelor
+  status: draft
+  state: extant
+  tongue: calvenic
+  common_name: the Lamplands
+  meaning: Lamp-land (cal + venna)
+  notes: The heartland, where the First Lantern was lit.
+- id: drovask
+  name: Drovask
+  level: continent
+  parent: vaelor
+  status: draft
+  state: extant
+  tongue: drovic
+  common_name: the Ironroots
+  meaning: Iron-root (drov + ask)
+  notes: 'Mountain continent of the Drov. Calvenic legal name: Torrevenna, ''stone-land''.'
+- id: sarressa
+  name: Sarressa
+  level: continent
+  parent: vaelor
+  status: draft
+  state: extant
+  tongue: calvenic
+  common_name: the Sundown Isles
+  meaning: West-waters (sar + essa)
+  notes: Western coasts and islands.
+- id: sevmok
+  name: Sevmok
+  level: continent
+  parent: vaelor
+  status: draft
+  state: extant
+  tongue: drovic
+  common_name: the Coldmarch
+  meaning: North-dark (sev + mok)
+  notes: The frozen north, where the Dusk lies deepest. Named by the Drov, the only people who went there.
+- id: aurendal
+  name: Aurendal
+  level: region
+  parent: calvenna
+  status: draft
+  state: extant
+  tongue: first-speech
+  common_name: the Golden Dale
+  meaning: The golden dale (aur + en + dal)
+  notes: The oldest realm, seat of the First Lantern. Kept its First Speech name because it was already
+    ancient when the Lanterns came.
+- id: ambravenna
+  name: Ambravenna
+  level: region
+  parent: calvenna
+  status: draft
+  state: extant
+  tongue: calvenic
+  common_name: the Emberfold
+  meaning: Ember-land (ambra + venna)
+  notes: Farm valleys lit by a chain of lesser Lanterns.
+- id: brackenmoor
+  name: Brackenmoor
+  level: region
+  parent: calvenna
+  status: draft
+  state: extant
+  tongue: hearth-speech
+  meaning: 'Plain description: moor of bracken'
+  notes: Hearth country of farms and inns. Never had a high name, because no lord ever wanted it. Its
+    people are proud of that.
+- id: essalume
+  name: Essalume
+  level: region
+  parent: calvenna
+  status: draft
+  state: extant
+  tongue: calvenic
+  common_name: the Glimmerwater
+  meaning: Water-gleam (essa + lume)
+  notes: Twilight river-forests where the rivers shine at dusk. Home of the Essari.
+- id: morcallis
+  name: Morcallis
+  level: region
+  parent: calvenna
+  status: draft
+  state: lost
+  tongue: calvenic
+  common_name: the Lampless
+  meaning: The lamp gone dark (mor + cal + -is)
+  notes: A kingdom whose Lantern failed. Renamed after its fall. Now lies in the Dusk.
+- id: serravir
+  name: Serravir
+  level: region
+  parent: drovask
+  status: draft
+  state: extant
+  tongue: calvenic
+  common_name: the High Watch
+  meaning: Ridge-watch (serra + virra)
+  notes: Mountain refuges of the Selvirra.
+- id: calissar
+  name: Calissar
+  level: city
+  parent: aurendal
+  status: draft
+  state: extant
+  tongue: calvenic
+  common_name: Callis
+  meaning: Great lamp-city (cal + -issar)
+  notes: Capital of Aurendal, built around the First Lantern.
+- id: ilenvir
+  name: Ilenvir
+  level: city
+  parent: essalume
+  status: draft
+  state: extant
+  tongue: calvenic
+  common_name: Ilver
+  meaning: Sun-watch (ilen + virra)
+  notes: Temple-observatory city where the Arts-keepers have measured the sun's dimming for a thousand
+    years.
+- id: essamar
+  name: Essamar
+  level: city
+  parent: sarressa
+  status: draft
+  state: extant
+  tongue: calvenic
+  common_name: Samar
+  meaning: Water-gate (essa + mar)
+  notes: The great port of the Sundown Isles.
+- id: virra
+  name: Virra
+  level: city
+  parent: aurendal
+  status: draft
+  state: extant
+  tongue: calvenic
+  common_name: Vigil
+  meaning: The Watch
+  notes: Frontier fortress-city facing the Dusk. Soldiers only ever call it Vigil.
+- id: selcallis
+  name: Selcallis
+  level: city
+  parent: morcallis
+  status: draft
+  state: lost
+  tongue: calvenic
+  common_name: Old Callis
+  meaning: The old lamp-city (sel + cal + -is)
+  notes: Lost capital of Morcallis, now in the Dusk.
+- id: brazhak
+  name: Brazhak
+  level: city
+  parent: drovask
+  status: draft
+  state: extant
+  tongue: drovic
+  common_name: the Forge
+  meaning: Forge-place (brazh + -ak)
+  notes: Forge-city of the Drov, where Lantern housings are cast.
+- id: candlemere
+  name: Candlemere
+  level: town
+  parent: ambravenna
+  status: draft
+  state: extant
+  tongue: hearth-speech
+  meaning: Candle-lake
+  notes: Lake town of the lantern-glass makers. The lake glows at night.
+- id: emberwick
+  name: Emberwick
+  level: village
+  parent: brackenmoor
+  status: draft
+  state: extant
+  tongue: hearth-speech
+  meaning: Ember-hamlet
+  notes: Quiet hamlet.
+- id: lastlight
+  name: Lastlight
+  level: village
+  parent: aurendal
+  status: draft
+  state: extant
+  tongue: hearth-speech
+  meaning: The last light
+  notes: The last village before the Dusk, beyond Vigil. Its name was a joke once. It isn't any more.

@@ -1,0 +1,56 @@
+# Zaeru Universe: Peoples and Species Registry
+#
+# Every people or species in canon is listed here once.
+# stance_on_magic uses the four stances in canon/foundation/magic.md:
+#   practitioners | engineers | abjurers | unaware   (a people may hold several)
+# Names follow canon/languages/tongues-of-vaelor.md (for peoples of Vaelor).
+
+- id: humans
+  name: Humans
+  own_name: null
+  calvenic_name: Vennar        # "people of the land"
+  common_name: Men, the hearthfolk
+  homeworld: vaelor
+  status: draft
+  stance_on_magic: [unaware, practitioners]
+  description: >
+    The most numerous people of Vaelor, found in every realm. Most are unaware
+    of the Current. A few serve in the Lantern Orders as practitioners.
+
+- id: selvirra
+  name: Selvirra
+  own_name: Selvirra
+  calvenic_name: Selvirra      # sel "old" + virra "watch": "the old watchers"
+  common_name: the Undimmed
+  homeworld: vaelor
+  homeland: serravir
+  status: draft
+  stance_on_magic: [practitioners]
+  description: >
+    Tall, long-lived and few. Keepers of the oldest Arts. Commoners call them
+    "the Undimmed" because they don't seem to age while the sun fades.
+
+- id: drov
+  name: Drov
+  own_name: Drov               # Drovic: "iron", and also "us"
+  calvenic_name: Torrar        # "stone-house"
+  common_name: the stone-folk
+  homeworld: vaelor
+  homeland: drovask
+  status: draft
+  stance_on_magic: [engineers]
+  description: >
+    Stout mountain people and master smiths who cast the Lantern housings.
+    They work the Current through craft, not will.
+
+- id: essari
+  name: Essari
+  own_name: Essari
+  calvenic_name: Essari        # "water-folk"
+  common_name: the Gloamfolk
+  homeworld: vaelor
+  homeland: essalume
+  status: draft
+  stance_on_magic: [practitioners, unaware]
+  description: >
+    Slender river-folk of the Glimmerwater, with eyes adapted to twilight.

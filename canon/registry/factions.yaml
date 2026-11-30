@@ -1,0 +1,58 @@
+# Zaeru Universe: Factions and Alliances Registry
+#
+# type: order | guild | movement | cult | state | alliance
+# Every faction lists its home (a place id) and its members (people ids).
+
+- id: lantern-orders
+  name: The Lantern Orders
+  high_name: Callar            # Calvenic: "lamp-houses"
+  type: order
+  home: calvenna
+  members: [humans, selvirra]
+  status: draft
+  description: >
+    The sworn keepers of the Lanterns, one Order to each realm. Their
+    practitioners work the Current through the Ancient Arts.
+
+- id: the-vigilant
+  name: The Vigilant
+  high_name: Virrar            # Calvenic: "house of the watch"
+  type: order
+  parent_faction: lantern-orders
+  home: calissar
+  members: [humans, selvirra]
+  status: draft
+  description: The eldest Lantern Order, guardians of the First Lantern in Calissar.
+
+- id: lanternwrights
+  name: The Lanternwrights
+  high_name: Brazhov           # Drovic: "forge-kin"
+  type: guild
+  home: brazhak
+  members: [drov]
+  status: draft
+  description: >
+    The Drov guild that casts and repairs Lantern housings. Its secrets pass
+    from parent to child.
+
+- id: the-unlit
+  name: The Unlit
+  high_name: null
+  type: movement
+  home: calvenna
+  members: [humans]
+  status: draft
+  description: >
+    A movement among men who believe the Arts are draining the sun, and who
+    refuse them. Abjurers.
+
+- id: the-quieting
+  name: The Quieting
+  high_name: Zaerun            # First Speech: "those who wait"
+  type: cult
+  home: null                   # hidden
+  members: [humans]            # others unknown
+  status: draft
+  description: >
+    A secret cult that worships the Stillness, Zaeru, "that which waits", and
+    works to put the Lanterns out. Its name ties back to the name of the universe.

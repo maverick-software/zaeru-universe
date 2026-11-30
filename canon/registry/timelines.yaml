@@ -1,0 +1,31 @@
+# Zaeru Universe: Timeline Registry
+#
+# Every timeline in canon is listed here. See Immutable Laws III-V.
+#
+# - The Prime timeline (id: prime) is the original. Unless a story says
+#   otherwise, it is set in Prime.
+# - A branch exists only because a rift opened. Each branch records:
+#     parent:        the timeline it split from
+#     branch_point:  the date in the parent where the rift opened
+#     cause:         the event that tore the rift
+#     source:        the accepted story that established it
+# - Branch ids are never reused. Entries are never deleted.
+# - Each branch keeps its own master timeline file under
+#   canon/timeline/branches/<id>.md once it has accepted events.
+
+- id: prime
+  name: The Prime Timeline
+  parent: null
+  branch_point: null
+  cause: null
+  source: canon/foundation/cosmology.md
+  status: draft
+
+# Example of a branch entry (not canon):
+# - id: br-0001
+#   name: "The Aurendal Rift"
+#   parent: prime
+#   branch_point: "1241 AL"
+#   cause: "A traveller arrives from 1300 AL and tries to save the First Lantern"
+#   source: canon/stories/0007-....md
+#   status: canon
