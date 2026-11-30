@@ -62,12 +62,12 @@ Every practitioner, tradition and device has a ceiling: how much Current it can 
 
 Every people, species and faction in Zaeru falls into one or more of these stances. Each is recorded as culture, and none is "correct."
 
-| Stance | Description | Example *(to be named in canon)* |
+| Stance | Description | On Vaelor |
 |---|---|---|
-| **The Practitioners** | Peoples who keep the **Ancient Arts** and work the Current through trained will, passed down by teaching and lineage | The Lantern Orders of Vaelor are a likely example |
-| **The Engineers** | Peoples who tap the Current through **technology**: devices, engines, weapons and ships | *(open)* |
-| **The Abjurers** | Peoples who **reject** magic altogether, on religious, ethical or practical grounds. Some forbid it, some hunt it, some simply refuse it | *(open)* |
-| **The Unaware** | Peoples who **don't know** the Current exists. They may see its effects as miracles, superstition or coincidence | *(open)* |
+| **The Practitioners** | Peoples who keep the **Ancient Arts** and work the Current through trained will, passed down by teaching and lineage | The Lantern Orders; the Selvirra; some Essari |
+| **The Engineers** | Peoples who tap the Current through **technology**: devices, engines, weapons and ships | The Drov and their Lanternwrights |
+| **The Abjurers** | Peoples who **reject** magic altogether, on religious, ethical or practical grounds. Some forbid it, some hunt it, some simply refuse it | The Unlit |
+| **The Unaware** | Peoples who **don't know** the Current exists. They may see its effects as miracles, superstition or coincidence | Most humans |
 
 A people can hold more than one stance. A kingdom might have Practitioners in its temples, Abjurers among its clergy, and a peasantry that is largely Unaware.
 

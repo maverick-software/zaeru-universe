@@ -25,7 +25,8 @@ Every story that is accepted becomes permanent history. The past is never rewrit
 | Path | What it holds |
 |---|---|
 | [`canon/foundation/`](canon/foundation/) | The bedrock: premise, cosmology, the **Immutable Laws**, the **Natural Order** (physical forces and the elements), and **Magic** |
-| [`canon/registry/`](canon/registry/) | Every named place, from galaxies down to villages, and every timeline (Prime and its branches), in structured, machine-checkable form |
+| [`canon/registry/`](canon/registry/) | Every named place, people, faction and timeline, in structured, machine-checkable form |
+| [`canon/languages/`](canon/languages/) | The tongues every name comes from |
 | [`canon/timeline/`](canon/timeline/) | The master timeline, ages and reckoning, plus reserved future periods |
 | [`canon/characters/`](canon/characters/) | Character records |
 | [`canon/stories/`](canon/stories/) | Accepted stories, in the order they were accepted |
@@ -38,9 +39,11 @@ Every story that is accepted becomes permanent history. The past is never rewrit
 
 - **Universe:** Zaeru
 - **Galaxy:** Caehlivar
-- **Primary world:** Vaelor, where the story begins and from which it spreads
+- **Primary world:** Vaelor, circling the dimming sun **Ilenna**, where the story begins and from which it spreads
 - **Other worlds of Caehlivar:** Orath, Taldra, Ithra, Kaelor, Thalor, Ardun
-- **First named land:** Aurendal, on Vaelor
+- **Where it begins:** Calissar, capital of Aurendal, on the continent of Calvenna
+- **Peoples of Vaelor:** humans, the Selvirra, the Drov and the Essari
+- **Tongues:** the First Speech, Calvenic, Hearth-speech and Drovic. See [`canon/languages/`](canon/languages/)
 - **Timelines:** the Prime timeline, plus any branches torn by time travel
 
 Start with the [premise](canon/foundation/premise.md).

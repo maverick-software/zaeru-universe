@@ -15,14 +15,15 @@ This document has two parts. **Part One** records what is physically true in can
 
 | Fact | Status |
 |---|---|
-| The universe is named **Zaeru** | Fact |
+| The universe is named **Zaeru**, First Speech for "that which waits" | Fact |
 | Zaeru works as our own universe does, under the Immutable Laws | Fact |
 | **Caehlivar** is a spiral galaxy of many stars | Fact |
 | Seven named worlds, each orbiting its own star: Vaelor, Orath, Taldra, Ithra, Kaelor, Thalor, Ardun | Fact |
 | Each world has its own peoples, species, factions and faiths | Fact *(details set by each world's founding canon)* |
 | **Vaelor** is where the founding story begins | Fact |
-| Vaelor's sun is dimming | Fact *(cause to be set by the founder)* |
-| The First Lantern burns in **Aurendal** on Vaelor | Fact |
+| Vaelor's sun, **Ilenna**, is dimming | Fact *(cause to be set by the founder)* |
+| The First Lantern burns in **Calissar**, capital of **Aurendal**, on the continent of **Calvenna** | Fact |
+| The kingdom of **Morcallis** fell into the Dusk when its Lantern failed | Fact *(date to be set)* |
 | The **Prime timeline** is the original timeline, and branches exist through rifts | Fact |
 | How Zaeru began, and what if anything came before | **Unknown**, open to future canon within the laws |
 

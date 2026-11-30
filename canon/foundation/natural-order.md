@@ -76,7 +76,7 @@ Before modern science, many peoples describe nature in terms of **classical elem
 | Breath | *Saer* | Air, wind, voice |
 | Root | *Ilv* | Living growth |
 
-This is **a belief system and a tradition**, recorded as culture. It is not physics. Other peoples and species have their own schemes.
+The Kindred names are words of the lost **First Speech** (see [the Tongues of Vaelor](../languages/tongues-of-vaelor.md)). This is **a belief system and a tradition**, recorded as culture. It is not physics. Other peoples and species have their own schemes.
 
 ---
 
@@ -92,7 +92,7 @@ Living things are born, grow, eat, breathe, age, sicken, heal and die by biology
 
 - **Caehlivar** is a spiral galaxy of many stars. Seven worlds are named so far: **Vaelor, Orath, Taldra, Ithra, Kaelor, Thalor and Ardun**, each orbiting its own star.
 - Stars are born, burn and die as in our universe.
-- **Vaelor's sun is dimming.** Ordinary stars like our Sun slowly brighten as they age, so this needs a real cause. *(Founder to choose. Options: a dying star, a dust or gas cloud passing between Vaelor and its sun, or an upper-dimensional effect.)*
+- **Vaelor's sun, Ilenna, is dimming.** Ordinary stars like our Sun slowly brighten as they age, so this needs a real cause. *(Founder to choose. Options: a dying star, a dust or gas cloud passing between Vaelor and its sun, or an upper-dimensional effect.)*
 - Each world's day, year, moons and seasons are set in that world's founding canon. *(Vaelor: founder to decide.)*
 
 ---

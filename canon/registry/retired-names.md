@@ -17,3 +17,8 @@ These names were considered and turned down. Don't use them for anything in cano
 | Adun | A Protoss hero in Blizzard's *StarCraft*. Replaced by **Ardun**. |
 | Bhairu | A folk name of the Hindu deity Bhairava. Avoided out of respect. |
 | Zaerudyne | Superseded by the shorter **Zaeru**. |
+| Kelmora | A wedding-dress line and a role-play forum. |
+| Selvar | A common personal name. |
+| The Nightward | A published novel. |
+| Caradune | A creature in the game *Coromon*. |
+| Thyrane | A metal band. |

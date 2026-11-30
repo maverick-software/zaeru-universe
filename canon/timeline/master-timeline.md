@@ -12,7 +12,7 @@ Entries are **append-only**: new events are added at the present edge or inside 
 
 ## Reckoning
 
-Vaelor counts years from the kindling of the First Lantern in Aurendal.
+Vaelor counts years from the kindling of the First Lantern in Calissar, Aurendal.
 
 - **AL**: *After Lighting*. Year 1 AL is the year the First Lantern was lit.
 - **BL**: *Before Lighting*, used for the Dimming and earlier. Dates before about 1,000 BL are legend, not fact.
@@ -32,8 +32,9 @@ Other worlds keep their own reckonings, which their own founding canon will defi
 
 | Date | Event | Source | Status |
 |---|---|---|---|
-| 1 AL | The First Lantern is kindled in Aurendal | [cosmology.md](../foundation/cosmology.md) | draft |
+| 1 AL | The First Lantern is kindled in Calissar, Aurendal | [cosmology.md](../foundation/cosmology.md) | draft |
 | *(to set)* | Height of the Age of Lanterns; a hundred Lanterns are said to burn *(legend)* | [cosmology.md](../foundation/cosmology.md) | draft |
+| *(to set)* | The Lantern of Morcallis fails; the kingdom falls into the Dusk and is renamed | [cosmology.md](../foundation/cosmology.md) | draft |
 | *(to set)* | **The Present**: the opening of the founding story | the founding story *(to be written)* | draft |
 
 ## The present edge
