@@ -12,7 +12,7 @@ The Zaeru Universe is a shared fictional universe with a permanent past and an o
 1. **Preserve the past.** Do not rewrite or contradict Accepted Canon.
 2. **Fit the timeline.** New events advance history or, as approved prequels, fill in the past without contradicting it.
 3. **Only approved content may be used.** Works may use only content in the Canon Repository. New content must be submitted, approved and incorporated before anyone may use it.
-4. **Share commercial revenue.** Commercial works pay three percent (3%) of Attributable Gross Revenue to the Foundation.
+4. **Share commercial revenue.** All commercial works pay one percent (1%) of Attributable Gross Revenue to the Foundation.
 
 ---
 
@@ -105,7 +105,7 @@ Using New Content in a Zaeru Work before all three steps are complete is outside
 
 ## 5. Condition: Share Commercial Revenue
 
-**5.1 Royalty.** For any Commercial Use of a Zaeru Work, you must pay the Foundation **three percent (3%) of Attributable Gross Revenue.**
+**5.1 Royalty.** For any Commercial Use of a Zaeru Work, you must pay the Foundation **one percent (1%) of Attributable Gross Revenue.**
 
 **5.2 Payment and reporting.** Royalties are calculated by calendar quarter and are due, with a written report, within **forty-five (45) days** after each quarter ends. Each report must state, for each Zaeru Work, the sales channels, units or transactions, gross revenue, Attributable Gross Revenue and the royalty paid.
 
@@ -119,7 +119,7 @@ Using New Content in a Zaeru Work before all three steps are complete is outside
 
 **5.7 Late payment.** Unpaid royalties accrue interest at the lesser of one percent (1%) per month or the maximum rate permitted by law.
 
-*Example: $100,000 in Attributable Gross Revenue means $3,000 paid to the Foundation and $97,000 retained by the creator before expenses.*
+*Example: $100,000 in Attributable Gross Revenue means $1,000 paid to the Foundation and $99,000 retained by the creator before expenses.*
 
 ---
 
@@ -200,7 +200,7 @@ Using New Content in a Zaeru Work before all three steps are complete is outside
 These notes are not part of the License. They flag the questions the founder's concept guide itself raised.
 
 - **D-1. Scope of protectable material.** Copyright protects expression, not ideas. Short names and general concepts may not be protectable. Please assess how far a license can bind users of Canon Elements that aren't independently protected, and whether a contract-based (click-through or registration) model is needed alongside the copyright license.
-- **D-2. Royalty enforceability.** Is the 3% royalty enforceable as a condition of a public license? What is the right mechanism for collection, reporting, audit and remedies, especially for sales made through third-party platforms?
+- **D-2. Royalty enforceability.** Is the 1% royalty enforceable as a condition of a public license? What is the right mechanism for collection, reporting, audit and remedies, especially for sales made through third-party platforms?
 - **D-3. Approved-content-only model.** The founder has decided (2026-11-30) that works may use only content in the Canon Repository, and that New Content must be approved and incorporated before use. This replaces the concept guide's "publish as noncanonical" model. Please assess enforceability, especially for New Content that the creator wrote and that is not itself a Canon Element, and how to handle works that use only existing canon with no New Content.
 - **D-4. Contributor grants (Section 6).** Please confirm that the "elements, not expression" split is workable and that the irrevocable grant to future creators is enforceable.
 - **D-5. Foundation entity.** What legal form should the Foundation take (for example a nonprofit, an LLC or a trust)? The guide notes that royalties may not qualify as charitable donations.

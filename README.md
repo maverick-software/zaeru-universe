@@ -18,7 +18,7 @@ Every story that is accepted becomes permanent history. The past is never rewrit
 1. **Preserve the past.** Accepted canon is never rewritten, retconned or contradicted.
 2. **Fit the timeline.** New events either move history forward or, as approved **prequels**, fill in the past without contradicting it.
 3. **Only approved content may be used.** Creators may use only what is in this repository. Any new content, such as characters, places, events or prequel history, must be submitted, approved and incorporated before anyone may use it.
-4. **Share commercial revenue.** Commercial works pay 3% of attributable gross revenue to the foundation that keeps the archive, reported quarterly. *(See [LICENSE.md](LICENSE.md), draft pending legal review.)*
+4. **Share commercial revenue.** All commercial works pay 1% of gross revenue to the foundation that keeps the archive, reported quarterly. *(See [LICENSE.md](LICENSE.md), draft pending legal review.)*
 
 ## Where things live
 
