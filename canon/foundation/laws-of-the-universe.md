@@ -7,6 +7,8 @@ immutable: true   # once merged, these laws can never be changed, only clarified
 
 # The Immutable Laws of Zaeru
 
+*Companion document:* [The Natural Order](natural-order.md) *covers physical forces (gravity, time, matter, life, the heavens) and the five elements.*
+
 These are the rules the universe obeys. No story, however popular, may break them. The canon review agent checks every submission against this file first.
 
 Each law has:

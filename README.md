@@ -24,7 +24,7 @@ Every story that is accepted becomes permanent history. The past is never rewrit
 
 | Path | What it holds |
 |---|---|
-| [`canon/foundation/`](canon/foundation/) | The bedrock: premise, cosmology, and the **Immutable Laws** of the universe |
+| [`canon/foundation/`](canon/foundation/) | The bedrock: premise, cosmology, the **Immutable Laws**, and the **Natural Order** (physical forces and the elements) |
 | [`canon/registry/`](canon/registry/) | Every named place, from galaxies down to villages, in a structured, machine-checkable form |
 | [`canon/timeline/`](canon/timeline/) | The master timeline, ages and reckoning, plus reserved future periods |
 | [`canon/characters/`](canon/characters/) | Character records |
