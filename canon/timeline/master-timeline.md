@@ -42,7 +42,7 @@ The **present edge** is the latest moment canon has reached in a timeline. Every
 
 1. **at or after the present edge**, or
 2. **inside a reserved period** it holds (see below), or
-3. **in the past**, as long as it adds nothing that contradicts or changes existing events. Filling in the background is allowed. Changing what is known is not, or
+3. **in the past, as an approved prequel**, as long as it contradicts nothing already recorded. Filling in history is welcome. Changing what is known is not, or
 4. **in a branch timeline**. A story in which a time traveller changes the past opens a new branch from that point (Immutable Law IV) and is filed there. The Prime timeline is untouched.
 
 ## Reserved periods

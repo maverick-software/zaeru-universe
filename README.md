@@ -16,8 +16,8 @@ Every story that is accepted becomes permanent history. The past is never rewrit
 ## The four rules
 
 1. **Preserve the past.** Accepted canon is never rewritten, retconned or contradicted.
-2. **Advance the timeline.** New canonical events move history forward from the present edge of the timeline.
-3. **Submit new lore.** Additions are reviewed before they become official. Work that hasn't been accepted may still be published, but it must be labelled *noncanonical*.
+2. **Fit the timeline.** New events either move history forward or, as approved **prequels**, fill in the past without contradicting it.
+3. **Only approved content may be used.** Creators may use only what is in this repository. Any new content, such as characters, places, events or prequel history, must be submitted, approved and incorporated before anyone may use it.
 4. **Share commercial revenue.** Commercial works pay 3% of attributable gross revenue to the foundation that keeps the archive, reported quarterly. *(See [LICENSE.md](LICENSE.md), draft pending legal review.)*
 
 ## Where things live

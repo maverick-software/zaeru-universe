@@ -29,15 +29,22 @@ The Foundation exists to keep the Zaeru Universe **open to all creators** and **
 
 **4.1** Every submission is checked against the latest Accepted Canon before acceptance.
 
-**4.2** The Foundation may use automated tools, including an AI canon reviewer, to identify conflicts, cite the relevant canon and suggest revisions. **Automated tools only recommend. Every acceptance or rejection is decided by the Foundation.**
+**4.2** Submissions arrive by pull request to the Canon Repository or through another channel the Foundation publishes as approved.
 
-**4.3** A rejection must give the submitter written reasons and, where possible, the changes that would make the work acceptable.
+**4.3** Review and incorporation are carried out by a **review team** appointed by the Foundation, an **AI canon agent** operating under the Foundation's published rules, or both. Reviewers:
+- (a) check the submission against the Laws of the Universe and all Accepted Canon, citing the specific canon behind any conflict;
+- (b) adapt the submission where needed so that it fits the Universe, and show the submitter the proposed incorporated version; and
+- (c) incorporate approved content into the Canon Repository, updating the registries and timelines.
 
-**4.4** The Foundation shall review submissions in a fair and timely way, and shall not reject a work for its viewpoint, quality of prose, or competition with the Foundation's own interests, but only for conflict with canon, the Laws of the Universe, the License, or the law.
+**4.4** The Foundation decides how much authority to give the AI canon agent and publishes that decision. Until it decides otherwise, the agent recommends and a person approves.
+
+**4.5** A rejection must give the submitter written reasons and, where possible, the changes that would make the work acceptable.
+
+**4.6** The Foundation shall review submissions in a fair and timely way, and shall not reject a work for its viewpoint, quality of prose, or competition with the Foundation's own interests, but only for conflict with canon, the Laws of the Universe, the License, or the law.
 
 ## Article 5: Timeline Reservations
 
-The Foundation may grant authors reservations of future timeline periods and places for up to 12 months, renewable, in order to reduce conflicts. Reservations are published in the Canon Repository.
+The Foundation may grant authors reservations of timeline periods, past or future, and places for up to 12 months, renewable, in order to reduce conflicts. Reservations are published in the Canon Repository.
 
 ## Article 6: Disputes
 

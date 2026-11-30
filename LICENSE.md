@@ -10,8 +10,8 @@
 The Zaeru Universe is a shared fictional universe with a permanent past and an open future. The Founder has established its original story, mythology and laws. This License lets anyone create new works in the Universe, for commercial or noncommercial purposes, on four conditions:
 
 1. **Preserve the past.** Do not rewrite or contradict Accepted Canon.
-2. **Advance the timeline.** New canonical events move history forward.
-3. **Submit new lore.** Additions are reviewed before they become official, and works are labelled noncanonical until they are accepted.
+2. **Fit the timeline.** New events advance history or, as approved prequels, fill in the past without contradicting it.
+3. **Only approved content may be used.** Works may use only content in the Canon Repository. New content must be submitted, approved and incorporated before anyone may use it.
 4. **Share commercial revenue.** Commercial works pay three percent (3%) of Attributable Gross Revenue to the Foundation.
 
 ---
@@ -34,11 +34,11 @@ The Zaeru Universe is a shared fictional universe with a permanent past and an o
 
 **1.8 "Zaeru Work"** means any work, in any medium, that uses Canon Elements.
 
-**1.9 "Canonical Work"** means a Zaeru Work, or the portion of it, that the Foundation has accepted into Accepted Canon.
+**1.9 "New Content"** means any fictional element that is not already established in Accepted Canon, such as a new character, place, species, faction, technology, event, period of history (including prequel history), or fact about an existing element.
 
-**1.10 "Noncanonical Work"** means any Zaeru Work that is not a Canonical Work.
+**1.10 "Approved Channel"** means a pull request to the Canon Repository, or any other submission channel the Foundation publishes as approved.
 
-**1.11 "Submission"** means a Zaeru Work, with its required metadata, submitted to the Foundation for consideration as canon, in the manner the Canon Repository describes.
+**1.11 "Submission"** means New Content, with its required metadata and any work it appears in, submitted to the Foundation through an Approved Channel for consideration as canon.
 
 **1.12 "Contributor"** means a person or entity that makes a Submission.
 
@@ -54,7 +54,7 @@ The Zaeru Universe is a shared fictional universe with a permanent past and an o
 
 ## 2. Grant of License
 
-**2.1 Grant.** Subject to the conditions of this License, the Founder and the Foundation grant you a **worldwide, non-exclusive, perpetual** license, revocable only under Section 9, to use the Canon Elements to create, reproduce, publish, distribute, perform, display, adapt and otherwise exploit Zaeru Works, in any medium now known or later developed.
+**2.1 Grant.** Subject to the conditions of this License, the Founder and the Foundation grant you a **worldwide, non-exclusive, perpetual** license, revocable only under Section 9, to use the Canon Elements **as they exist in Accepted Canon at the time of use** to create, reproduce, publish, distribute, perform, display, adapt and otherwise exploit Zaeru Works, in any medium now known or later developed.
 
 **2.2 No upfront fee.** No fee is required to obtain this License. Noncommercial use is royalty-free. Commercial Use is subject to the royalty in Section 5.
 
@@ -78,21 +78,28 @@ The Zaeru Universe is a shared fictional universe with a permanent past and an o
 
 ---
 
-## 4. Condition: Submission and Labelling
+## 4. Condition: Only Approved Content
 
-**4.1 Submit before publishing.** Before you first publish or distribute a Zaeru Work to the public, you must make a Submission of it to the Foundation. *(See drafting note D-3.)*
+**4.1 Repository content only.** A Zaeru Work may use **only** Canon Elements that are in Accepted Canon in the Canon Repository at the time the work is published or distributed.
 
-**4.2 Label until accepted.** Until the Foundation accepts a Zaeru Work, every published copy must carry this notice, or a substantially similar one, displayed where readers will reasonably see it:
+**4.2 New Content must be approved first.** A Zaeru Work may not include New Content until that New Content has been:
+- (a) **submitted** to the Foundation through an Approved Channel;
+- (b) **approved** by the Foundation; and
+- (c) **incorporated** into Accepted Canon in the Canon Repository.
 
-> *This is a noncanonical work set in the Zaeru Universe. It has not been accepted into official canon. Zaeru Universe © [Founder]. Used under the Perpetual Open Canon License.*
+Using New Content in a Zaeru Work before all three steps are complete is outside the scope of this License.
 
-**4.3 After acceptance.** Once accepted, the work may carry:
+**4.3 Prequels.** New Content may be set at any point in the timeline, including before the present edge, as **prequel** content, provided it is approved under Section 4.2 and does not contradict Accepted Canon.
 
-> *Official Zaeru Universe canon, accepted [date], Canon Record [number]. Used under the Perpetual Open Canon License.*
+**4.4 Incorporation as approved.** The Foundation may require changes to a Submission, or may adapt the New Content it contains, so that it fits the Universe and complies with the Laws of the Universe (see Section 6.2). **The version incorporated into the Canon Repository is the version that may be used.** If it differs from what was submitted, the incorporated version governs.
 
-**4.4 Declined works.** If the Foundation declines a Submission, you may still publish it as a Noncanonical Work, labelled under Section 4.2, provided it otherwise complies with this License.
+**4.5 Private drafting.** Nothing in this License prevents you from privately drafting, workshopping or sharing a work for the purpose of preparing a Submission, provided it is not published, distributed or used commercially before Section 4.2 is satisfied.
 
-**4.5 Timeline reservations.** The Foundation may grant reservations of future timeline periods to reduce conflicts between works. A reservation gives priority in review, not an exclusive right to use Canon Elements. Each Submission is checked against the latest Accepted Canon before acceptance.
+**4.6 Canon notice.** Every published Zaeru Work must carry this notice, or a substantially similar one, where readers will reasonably see it:
+
+> *Set in the Zaeru Universe. Uses canon as of [canon version or date]. Used under the Perpetual Open Canon License.*
+
+**4.7 Timeline reservations.** The Foundation may grant reservations of timeline periods, past or future, to reduce conflicts between Submissions. A reservation gives priority in review, not an exclusive right to use Canon Elements. Each Submission is checked against the latest Accepted Canon before it is approved.
 
 ---
 
@@ -121,14 +128,15 @@ The Zaeru Universe is a shared fictional universe with a permanent past and an o
 **6.1 You keep ownership.** A Contributor keeps copyright in the original expression of their Submission.
 
 **6.2 Grant to the Foundation.** By making a Submission, the Contributor grants the Foundation a worldwide, non-exclusive, royalty-free, perpetual and irrevocable license to:
-- (a) review the Submission, archive it and publish it in the Canon Repository; and
-- (b) if it is accepted, record the Canon Elements it establishes in the Canon Materials.
+- (a) review the Submission, archive it and publish it in the Canon Repository;
+- (b) **edit, adapt, condense, rename or combine** the New Content in the Submission as reasonably needed so that it fits the Universe and complies with the Laws of the Universe; and
+- (c) if it is approved, record the resulting Canon Elements in the Canon Materials.
 
 **6.3 Grant to future creators.** If a Submission is accepted, the Contributor grants to the Foundation and to every Licensee a worldwide, non-exclusive, royalty-free, perpetual and irrevocable license to use the **Canon Elements** the Submission establishes, on the same terms as this License. This is what allows the canon to grow. Others may build on your characters, places and events, but they may not copy your text.
 
 **6.4 Contributor warranties.** The Contributor warrants that the Submission is their original work, or is otherwise lawfully submitted; that they have the right to make the grants in this Section; and that the Submission does not infringe anyone else's rights.
 
-**6.5 No obligation to accept.** The Foundation may accept or decline any Submission. It may use automated tools, including AI review, to assist, but final decisions are made by the Foundation.
+**6.5 No obligation to accept.** The Foundation may accept, decline or request changes to any Submission. Review and incorporation may be carried out by a team appointed by the Foundation, by an AI agent operating under the Foundation's rules, or by both, as the Charter provides.
 
 **6.6 Accepted canon is permanent.** Once accepted, a Contributor may not withdraw the Canon Elements their Submission established from Accepted Canon.
 
@@ -138,7 +146,7 @@ The Zaeru Universe is a shared fictional universe with a permanent past and an o
 
 **7.1 Attribution.** Every Zaeru Work must credit the Zaeru Universe and refer readers to the Canon Repository, in a manner reasonable for the medium.
 
-**7.2 No endorsement.** You may not state or imply that the Founder or the Foundation endorses, sponsors or approves your Zaeru Work, except as Section 4.3 allows for Canonical Works.
+**7.2 No endorsement.** You may not state or imply that the Founder or the Foundation endorses, sponsors or approves your Zaeru Work, except as Section 4.6 provides.
 
 ---
 
@@ -152,7 +160,7 @@ The Zaeru Universe is a shared fictional universe with a permanent past and an o
 
 ## 9. Termination
 
-**9.1 Automatic termination.** Your rights under this License terminate automatically if you fail to pay royalties under Section 5, fail to label a work under Section 4, or otherwise materially breach this License, and you do not cure the breach within **thirty (30) days** after written notice from the Foundation.
+**9.1 Automatic termination.** Your rights under this License terminate automatically if you fail to pay royalties under Section 5, publish unapproved New Content contrary to Section 4, or otherwise materially breach this License, and you do not cure the breach within **thirty (30) days** after written notice from the Foundation.
 
 **9.2 Reinstatement.** Your rights are reinstated once the breach is cured and any amounts owed are paid, unless the Foundation has given notice of termination for repeated breach (three or more breaches in any 24-month period).
 
@@ -193,7 +201,7 @@ These notes are not part of the License. They flag the questions the founder's c
 
 - **D-1. Scope of protectable material.** Copyright protects expression, not ideas. Short names and general concepts may not be protectable. Please assess how far a license can bind users of Canon Elements that aren't independently protected, and whether a contract-based (click-through or registration) model is needed alongside the copyright license.
 - **D-2. Royalty enforceability.** Is the 3% royalty enforceable as a condition of a public license? What is the right mechanism for collection, reporting, audit and remedies, especially for sales made through third-party platforms?
-- **D-3. Submit-before-publish.** The concept guide says creators "may publish compliant independent works after submission." Section 4.1 makes submission a precondition of publication. Please consider whether this is enforceable and practical, or whether it should be a requirement only for works that seek canon status.
+- **D-3. Approved-content-only model.** The founder has decided (2026-11-30) that works may use only content in the Canon Repository, and that New Content must be approved and incorporated before use. This replaces the concept guide's "publish as noncanonical" model. Please assess enforceability, especially for New Content that the creator wrote and that is not itself a Canon Element, and how to handle works that use only existing canon with no New Content.
 - **D-4. Contributor grants (Section 6).** Please confirm that the "elements, not expression" split is workable and that the irrevocable grant to future creators is enforceable.
 - **D-5. Foundation entity.** What legal form should the Foundation take (for example a nonprofit, an LLC or a trust)? The guide notes that royalties may not qualify as charitable donations.
 - **D-6. Trademark.** Should "Zaeru" and "Zaeru Universe" be registered, and in which classes (books, games, entertainment, merchandise)?
