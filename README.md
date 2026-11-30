@@ -1,5 +1,48 @@
 # The Zaeru Universe
 
-A shared high-fantasy universe with a permanent past and an open future.
+*A shared high-fantasy universe with a permanent past and an open future.*
 
-The foundation is being drafted. See the open pull requests.
+> *What has burned cannot be unburned. What is kindled may yet be carried.*
+> — inscription above the Gate of the First Lantern, Aurendal
+
+---
+
+## What this is
+
+The Zaeru Universe is an open canon. Its founder sets down the first story: the mythology, the laws of the world, and the peoples, places and histories that begin it. After that, **anyone** can write new stories in this universe, for fun or for profit, under the [Zaeru Open Canon License](LICENSE.md).
+
+Every story that is accepted becomes permanent history. The past is never rewritten. The future is always open.
+
+## The four rules
+
+1. **Preserve the past.** Accepted canon is never rewritten, retconned or contradicted.
+2. **Advance the timeline.** New canonical events move history forward from the present edge of the timeline.
+3. **Submit new lore.** Additions are reviewed before they become official. Work that hasn't been accepted may still be published, but it must be labelled *noncanonical*.
+4. **Share commercial revenue.** Commercial works pay a small royalty to the foundation that keeps the archive. *(Terms are still being drafted. See [LICENSE.md](LICENSE.md).)*
+
+## Where things live
+
+| Path | What it holds |
+|---|---|
+| [`canon/foundation/`](canon/foundation/) | The bedrock: premise, cosmology, and the **Immutable Laws** of the universe |
+| [`canon/registry/`](canon/registry/) | Every named place, from galaxies down to villages, in a structured, machine-checkable form |
+| [`canon/timeline/`](canon/timeline/) | The master timeline, ages and reckoning, plus reserved future periods |
+| [`canon/characters/`](canon/characters/) | Character records |
+| [`canon/stories/`](canon/stories/) | Accepted stories, in the order they were accepted |
+| [`submissions/`](submissions/) | How to submit new canon |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | The full submission and review process |
+| [`LICENSE.md`](LICENSE.md) | The license *(draft placeholder)* |
+
+## The setting at a glance
+
+- **Universe:** Zaeru
+- **Galaxy:** Caehlivar
+- **Primary world:** Vaelor, where the story begins and from which it spreads
+- **Other worlds of Caehlivar:** Orath, Taldra, Ithra, Kaelor, Thalor, Ardun
+- **First named land:** Aurendal, on Vaelor
+
+Start with the [premise](canon/foundation/premise.md).
+
+## Status
+
+**Foundation draft.** Nothing here is final until the founder approves it and it is merged into `main`.

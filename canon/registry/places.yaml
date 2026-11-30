@@ -1,0 +1,135 @@
+# Zaeru Universe: Place Registry
+#
+# Every named place in canon must appear here exactly once.
+# Hierarchy (largest to smallest):
+#   universe > galaxy > star_system > planet > continent > region
+#   > state_territory > city > town > village
+#
+# Rules checked by the review agent:
+#   - `id` is unique and never reused, even if a place is destroyed.
+#   - `parent` must point to an existing id exactly one level up
+#     (a level may be skipped only when the parent level is still unnamed).
+#   - `name` is unique within the same parent.
+#   - Accepted entries are never deleted. A place that is destroyed or lost
+#     gets `state: lost` plus the canon reference that records it.
+#
+# status: draft | canon       (draft = proposed in this PR, not yet accepted)
+# state:  extant | lost | unknown
+
+- id: zaeru
+  name: Zaeru
+  level: universe
+  parent: null
+  status: draft
+  state: extant
+  notes: '"That which waits" in the old tongue. Proper name of the universe.'
+
+- id: caehlivar
+  name: Caehlivar
+  level: galaxy
+  parent: zaeru
+  status: draft
+  state: extant
+  aka: ["the Turning Hearth"]
+
+# --- Star systems (names pending) -------------------------------------------
+
+- id: sys-vaelor
+  name: null            # star and system name pending the founder's choice
+  level: star_system
+  parent: caehlivar
+  status: draft
+  state: extant
+- id: sys-orath
+  name: null
+  level: star_system
+  parent: caehlivar
+  status: draft
+  state: extant
+- id: sys-taldra
+  name: null
+  level: star_system
+  parent: caehlivar
+  status: draft
+  state: extant
+- id: sys-ithra
+  name: null
+  level: star_system
+  parent: caehlivar
+  status: draft
+  state: extant
+- id: sys-kaelor
+  name: null
+  level: star_system
+  parent: caehlivar
+  status: draft
+  state: extant
+- id: sys-thalor
+  name: null
+  level: star_system
+  parent: caehlivar
+  status: draft
+  state: extant
+- id: sys-ardun
+  name: null
+  level: star_system
+  parent: caehlivar
+  status: draft
+  state: extant
+
+# --- Planets -----------------------------------------------------------------
+
+- id: vaelor
+  name: Vaelor
+  level: planet
+  parent: sys-vaelor
+  status: draft
+  state: extant
+  role: primary          # the story begins here and expands outward
+- id: orath
+  name: Orath
+  level: planet
+  parent: sys-orath
+  status: draft
+  state: extant
+- id: taldra
+  name: Taldra
+  level: planet
+  parent: sys-taldra
+  status: draft
+  state: extant
+- id: ithra
+  name: Ithra
+  level: planet
+  parent: sys-ithra
+  status: draft
+  state: extant
+- id: kaelor
+  name: Kaelor
+  level: planet
+  parent: sys-kaelor
+  status: draft
+  state: extant
+- id: thalor
+  name: Thalor
+  level: planet
+  parent: sys-thalor
+  status: draft
+  state: extant
+- id: ardun
+  name: Ardun
+  level: planet
+  parent: sys-ardun
+  status: draft
+  state: extant
+
+# --- Vaelor ------------------------------------------------------------------
+
+- id: aurendal
+  name: Aurendal
+  level: region          # pending the founder's confirmation: region or city
+  parent: vaelor         # continent not yet named
+  status: draft
+  state: extant
+  meaning: '"The golden dale"'
+  notes: Seat of the First Lantern, the oldest flame still burning on Vaelor.
