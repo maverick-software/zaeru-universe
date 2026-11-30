@@ -9,7 +9,7 @@
 
 ## What this is
 
-The Zaeru Universe is an open canon. Its founder sets down the first story: the mythology, the laws of the world, and the peoples, places and histories that begin it. After that, **anyone** can write new stories in this universe, for fun or for profit, under the [Zaeru Open Canon License](LICENSE.md).
+The Zaeru Universe is an open canon. Its founder sets down the first story: the mythology, the laws of the world, and the peoples, places and histories that begin it. After that, **anyone** can write new stories in this universe, for fun or for profit, under the [Perpetual Open Canon License](LICENSE.md) *(draft)*.
 
 Every story that is accepted becomes permanent history. The past is never rewritten. The future is always open.
 
@@ -18,20 +18,21 @@ Every story that is accepted becomes permanent history. The past is never rewrit
 1. **Preserve the past.** Accepted canon is never rewritten, retconned or contradicted.
 2. **Advance the timeline.** New canonical events move history forward from the present edge of the timeline.
 3. **Submit new lore.** Additions are reviewed before they become official. Work that hasn't been accepted may still be published, but it must be labelled *noncanonical*.
-4. **Share commercial revenue.** Commercial works pay a small royalty to the foundation that keeps the archive. *(Terms are still being drafted. See [LICENSE.md](LICENSE.md).)*
+4. **Share commercial revenue.** Commercial works pay 3% of attributable gross revenue to the foundation that keeps the archive, reported quarterly. *(See [LICENSE.md](LICENSE.md), draft pending legal review.)*
 
 ## Where things live
 
 | Path | What it holds |
 |---|---|
-| [`canon/foundation/`](canon/foundation/) | The bedrock: premise, cosmology, the **Immutable Laws**, and the **Natural Order** (physical forces and the elements) |
+| [`canon/foundation/`](canon/foundation/) | The bedrock: premise, cosmology, the **Immutable Laws**, the **Natural Order** (physical forces and the elements), and **Magic** |
 | [`canon/registry/`](canon/registry/) | Every named place, from galaxies down to villages, and every timeline (Prime and its branches), in structured, machine-checkable form |
 | [`canon/timeline/`](canon/timeline/) | The master timeline, ages and reckoning, plus reserved future periods |
 | [`canon/characters/`](canon/characters/) | Character records |
 | [`canon/stories/`](canon/stories/) | Accepted stories, in the order they were accepted |
 | [`submissions/`](submissions/) | How to submit new canon |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | The full submission and review process |
-| [`LICENSE.md`](LICENSE.md) | The license *(draft placeholder)* |
+| [`LICENSE.md`](LICENSE.md) | The Perpetual Open Canon License *(draft, pending legal review)* |
+| [`CHARTER.md`](CHARTER.md) | The Foundation's charter, including the permanent ban on retroactive changes *(draft)* |
 
 ## The setting at a glance
 

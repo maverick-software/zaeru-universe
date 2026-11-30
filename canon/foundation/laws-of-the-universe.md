@@ -9,7 +9,7 @@ immutable: true   # once merged, these laws can be clarified but never reversed
 
 These are the rules the universe obeys. No story may break them, however popular it is. The canon review agent checks every submission against this file first.
 
-*Companion document:* [The Natural Order](natural-order.md) *sets out the physical forces, matter and the elements in detail.*
+*Companion documents:* [The Natural Order](natural-order.md) *sets out the physical forces, matter and the elements, and* [Magic](magic.md) *sets out the Current, a natural force reached through will or technology.*
 
 Each law has:
 - **The law**: the rule itself.
